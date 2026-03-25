@@ -1,0 +1,78 @@
+{
+  "scriptId": "335",
+  "url": "file:///Users/dilliswararaogalala/workspace/js/clones/terminal_todo/src/create_domain.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 1649, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "Domain",
+      "ranges": [{ "startOffset": 17, "endOffset": 71, "count": 7 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "addTodo",
+      "ranges": [
+        { "startOffset": 75, "endOffset": 354, "count": 13 },
+        { "startOffset": 113, "endOffset": 177, "count": 1 },
+        { "startOffset": 177, "endOffset": 218, "count": 12 },
+        { "startOffset": 218, "endOffset": 288, "count": 1 },
+        { "startOffset": 288, "endOffset": 353, "count": 11 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "listTodo",
+      "ranges": [{ "startOffset": 358, "endOffset": 454, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "removeTodos",
+      "ranges": [
+        { "startOffset": 458, "endOffset": 660, "count": 2 },
+        { "startOffset": 526, "endOffset": 659, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "listTasks",
+      "ranges": [{ "startOffset": 664, "endOffset": 774, "count": 4 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "addTask",
+      "ranges": [
+        { "startOffset": 778, "endOffset": 1084, "count": 6 },
+        { "startOffset": 824, "endOffset": 888, "count": 1 },
+        { "startOffset": 888, "endOffset": 938, "count": 5 },
+        { "startOffset": 938, "endOffset": 1005, "count": 1 },
+        { "startOffset": 1005, "endOffset": 1083, "count": 4 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "markTask",
+      "ranges": [
+        { "startOffset": 1088, "endOffset": 1324, "count": 3 },
+        { "startOffset": 1177, "endOffset": 1247, "count": 1 },
+        { "startOffset": 1247, "endOffset": 1323, "count": 2 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "removeTask",
+      "ranges": [
+        { "startOffset": 1328, "endOffset": 1569, "count": 2 },
+        { "startOffset": 1419, "endOffset": 1568, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "createDomain",
+      "ranges": [{ "startOffset": 1601, "endOffset": 1647, "count": 7 }],
+      "isBlockCoverage": true
+    }
+  ]
+}

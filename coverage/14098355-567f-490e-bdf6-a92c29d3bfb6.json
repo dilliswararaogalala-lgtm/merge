@@ -1,0 +1,21 @@
+{
+  "scriptId": "336",
+  "url": "file:///Users/dilliswararaogalala/workspace/js/clones/terminal_todo/src/memory/create_storage.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 192, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "createStorage",
+      "ranges": [{ "startOffset": 29, "endOffset": 63, "count": 5 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "initStorage",
+      "ranges": [{ "startOffset": 93, "endOffset": 189, "count": 5 }],
+      "isBlockCoverage": true
+    }
+  ]
+}

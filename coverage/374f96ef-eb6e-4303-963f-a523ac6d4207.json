@@ -1,0 +1,136 @@
+{
+  "scriptId": "333",
+  "url": "file:///Users/dilliswararaogalala/workspace/js/clones/terminal_todo/src/memory/storage_adapter.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 1914, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "Adapter",
+      "ranges": [{ "startOffset": 18, "endOffset": 72, "count": 5 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "addTodo",
+      "ranges": [{ "startOffset": 76, "endOffset": 204, "count": 8 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "listTodo",
+      "ranges": [{ "startOffset": 208, "endOffset": 261, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "removeTodos",
+      "ranges": [{ "startOffset": 265, "endOffset": 498, "count": 3 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 346, "endOffset": 381, "count": 6 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 452, "endOffset": 487, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getTodoName",
+      "ranges": [
+        { "startOffset": 502, "endOffset": 675, "count": 2 },
+        { "startOffset": 657, "endOffset": 663, "count": 1 },
+        { "startOffset": 664, "endOffset": 670, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 579, "endOffset": 620, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getToDoid",
+      "ranges": [{ "startOffset": 679, "endOffset": 771, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 736, "endOffset": 765, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "listTasks",
+      "ranges": [{ "startOffset": 775, "endOffset": 868, "count": 5 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 834, "endOffset": 862, "count": 4 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "addTask",
+      "ranges": [{ "startOffset": 872, "endOffset": 1054, "count": 5 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "markTask",
+      "ranges": [
+        { "startOffset": 1058, "endOffset": 1270, "count": 2 },
+        { "startOffset": 1245, "endOffset": 1253, "count": 1 },
+        { "startOffset": 1254, "endOffset": 1265, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 1128, "endOffset": 1192, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "deleteTask",
+      "ranges": [{ "startOffset": 1274, "endOffset": 1468, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 1369, "endOffset": 1456, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getTaskName",
+      "ranges": [
+        { "startOffset": 1472, "endOffset": 1689, "count": 2 },
+        { "startOffset": 1671, "endOffset": 1677, "count": 1 },
+        { "startOffset": 1678, "endOffset": 1684, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 1555, "endOffset": 1639, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getTaskId",
+      "ranges": [{ "startOffset": 1693, "endOffset": 1832, "count": 2 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [
+        { "startOffset": 1758, "endOffset": 1821, "count": 2 },
+        { "startOffset": 1802, "endOffset": 1821, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "createAdapter",
+      "ranges": [{ "startOffset": 1865, "endOffset": 1912, "count": 5 }],
+      "isBlockCoverage": true
+    }
+  ]
+}

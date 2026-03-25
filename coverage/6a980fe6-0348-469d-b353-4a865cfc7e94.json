@@ -1,0 +1,21 @@
+{
+  "scriptId": "335",
+  "url": "file:///Users/dilliswararaogalala/workspace/js/clones/terminal_todo/src/sqlite/create_storage.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 680, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "createDataBase",
+      "ranges": [{ "startOffset": 75, "endOffset": 134, "count": 9 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "initDatabase",
+      "ranges": [{ "startOffset": 165, "endOffset": 678, "count": 9 }],
+      "isBlockCoverage": true
+    }
+  ]
+}

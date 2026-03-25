@@ -1,0 +1,21 @@
+{
+  "scriptId": "332",
+  "url": "file:///Users/dilliswararaogalala/workspace/js/clones/terminal_todo/test/create_storage_test.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 368, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 155, "endOffset": 213, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 247, "endOffset": 365, "count": 1 }],
+      "isBlockCoverage": true
+    }
+  ]
+}

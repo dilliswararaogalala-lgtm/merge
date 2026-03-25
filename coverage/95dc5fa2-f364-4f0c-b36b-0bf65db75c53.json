@@ -1,0 +1,26 @@
+{
+  "scriptId": "332",
+  "url": "file:///Users/dilliswararaogalala/workspace/js/clones/terminal_todo/test/sqlite/create_storage_test.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 548, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 278, "endOffset": 545, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 314, "endOffset": 398, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 441, "endOffset": 541, "count": 1 }],
+      "isBlockCoverage": true
+    }
+  ]
+}

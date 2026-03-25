@@ -1,0 +1,116 @@
+{
+  "scriptId": "334",
+  "url": "file:///Users/dilliswararaogalala/workspace/js/clones/terminal_todo/src/sqlite/storage_adapter.js",
+  "functions": [
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 0, "endOffset": 2234, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "Adapter",
+      "ranges": [{ "startOffset": 18, "endOffset": 57, "count": 10 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getTodoName",
+      "ranges": [
+        { "startOffset": 61, "endOffset": 306, "count": 2 },
+        { "startOffset": 288, "endOffset": 294, "count": 1 },
+        { "startOffset": 295, "endOffset": 301, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 233, "endOffset": 256, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getToDoid",
+      "ranges": [
+        { "startOffset": 310, "endOffset": 490, "count": 2 },
+        { "startOffset": 465, "endOffset": 476, "count": 1 },
+        { "startOffset": 477, "endOffset": 485, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "addTodo",
+      "ranges": [{ "startOffset": 494, "endOffset": 595, "count": 10 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "listTodo",
+      "ranges": [{ "startOffset": 599, "endOffset": 740, "count": 4 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 711, "endOffset": 734, "count": 3 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "removeTodos",
+      "ranges": [{ "startOffset": 744, "endOffset": 852, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "addTask",
+      "ranges": [{ "startOffset": 856, "endOffset": 991, "count": 6 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "listTasks",
+      "ranges": [{ "startOffset": 995, "endOffset": 1171, "count": 5 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 1142, "endOffset": 1165, "count": 4 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "markTask",
+      "ranges": [
+        { "startOffset": 1175, "endOffset": 1507, "count": 2 },
+        { "startOffset": 1465, "endOffset": 1473, "count": 1 },
+        { "startOffset": 1474, "endOffset": 1485, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "deleteTask",
+      "ranges": [{ "startOffset": 1511, "endOffset": 1656, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getTaskName",
+      "ranges": [
+        { "startOffset": 1660, "endOffset": 1938, "count": 2 },
+        { "startOffset": 1920, "endOffset": 1926, "count": 1 },
+        { "startOffset": 1927, "endOffset": 1933, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "",
+      "ranges": [{ "startOffset": 1865, "endOffset": 1888, "count": 1 }],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "getTaskId",
+      "ranges": [
+        { "startOffset": 1942, "endOffset": 2152, "count": 2 },
+        { "startOffset": 2127, "endOffset": 2138, "count": 1 },
+        { "startOffset": 2139, "endOffset": 2147, "count": 1 }
+      ],
+      "isBlockCoverage": true
+    },
+    {
+      "functionName": "createAdapter",
+      "ranges": [{ "startOffset": 2185, "endOffset": 2232, "count": 10 }],
+      "isBlockCoverage": true
+    }
+  ]
+}
